@@ -22,6 +22,27 @@ A web-based Ticket Management System developed using Python Flask and MySQL for 
 - Bootstrap
 
 
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Register Page
+![Register Page](screenshots/register.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Create Ticket
+![Create Ticket](screenshots/create-ticket.png)
+
+### View Tickets
+![View Tickets](screenshots/view-ticket.png)
+
+### Update Ticket
+![Update Ticket](screenshots/update-ticket.png)
+
+
 ## Project Structure
 
 - `app.py` — Main Flask application
