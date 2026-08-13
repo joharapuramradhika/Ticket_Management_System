@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>Update Ticket</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-warning">
+            <h3>Update Ticket</h3>
+        </div>
+
+        <div class="card-body">
+
+            <form method="POST">
+
+                <div class="mb-3">
+                    <label>Title</label>
+                    <input type="text"
+                        class="form-control"
+                        name="title"
+                        value="{{ ticket[1] }}">
+                </div>
+
+                <div class="mb-3">
+                    <label>Priority</label>
+
+                    <select class="form-select" name="priority">
+                        <option>Low</option>
+                        <option>Medium</option>
+                        <option>High</option>
+                    </select>
+
+                </div>
+
+                <div class="mb-3">
+                    <label>Status</label>
+
+                    <select class="form-select" name="status">
+                        <option>Open</option>
+                        <option>In Progress</option>
+                        <option>Closed</option>
+                    </select>
+
+                </div>
+
+                <button class="btn btn-warning">
+                    Update Ticket
+                </button>
+
+                <a href="/view" class="btn btn-secondary">
+                    Back
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+<footer class="text-center mt-5 mb-3 text-muted">
+    © 2026 Ticket Management System
+</footer>
+</html>

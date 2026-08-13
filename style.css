@@ -1,0 +1,33 @@
+body{
+    background:#eef3f8;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.navbar{
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.form-control{
+    border-radius:8px;
+}
+
+.btn{
+    border-radius:8px;
+}
+
+footer{
+    background-color:#d7dbdf;
+    color:white;
+    text-align:center;
+    padding:15px;
+    width:100%;
+    position:fixed;
+    bottom:0;
+    left:0;
+}
