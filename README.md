@@ -24,23 +24,17 @@ A web-based Ticket Management System developed using Python Flask and MySQL for 
 
 ## Screenshots
 
-### Login Page
-![Login Page](screenshots/login.png)
+## Screenshots
 
-### Register Page
-![Register Page](screenshots/register.png)
+The following screenshots demonstrate the main features and user interface of the Ticket Management System:
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+* **Login Page** – Allows registered users to securely log in to the system.
+* **Registration Page** – Allows new users to create an account.
+* **Dashboard** – Provides users with access to the main ticket management features.
+* **Create Ticket** – Allows users to create new support tickets with relevant details.
+* **View Tickets** – Displays the list of tickets and their current information.
+* **Update Ticket** – Allows users to modify ticket details and update their status.
 
-### Create Ticket
-![Create Ticket](screenshots/create-ticket.png)
-
-### View Tickets
-![View Tickets](screenshots/view-ticket.png)
-
-### Update Ticket
-![Update Ticket](screenshots/update-ticket.png)
 
 
 ## Project Structure
